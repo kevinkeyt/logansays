@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>LoganSays Privacy Policy</h1>
-<p class="date">Effective November 30, 2026</p>
+<p class="date">Effective December 4, 2026</p>
 
 <p>LoganSays is a talking-button app that helps a child communicate. It is set up and managed by a parent or caregiver. This policy explains what information the app handles and where that information goes.</p>
 
@@ -34,7 +34,12 @@
 <p>Sync is off by default. If you turn it on, your boards and words are stored in your private iCloud database through Apple's CloudKit, so they appear on your other devices signed in to the same Apple Account. Videos and music files are not synced. This data is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We cannot access your private iCloud data.</p>
 
 <h2>Child voices (Amazon Polly)</h2>
-<p>If you choose one of the child voices, the text of the word or phrase being spoken is sent to Amazon Web Services' Polly text-to-speech service, which turns it into audio. Only that text is sent. No name, device identifier or account information is included. Amazon processes the text under the <a href="https://aws.amazon.com/privacy/">AWS Privacy Notice</a>. The built-in device voices do not send anything off the device.</p>
+<p>If you choose one of the child voices, the text of the word or phrase being spoken is turned into audio by Amazon Web Services' Polly text-to-speech service. Each word is fetched once and then saved on your device. The built-in device voices do not send anything off the device.</p>
+<p>With LoganSays Plus, the request goes through a small LoganSays server hosted on Amazon Web Services. It receives three things: the text to speak, Apple's signed proof that this device has a LoganSays Plus subscription (or installed the app before Plus existed), and a random ID that Apple creates for this device. The proof is checked so that only subscribers use the voices. The random ID and the subscription's transaction number are used only to count requests and prevent abuse. They are stored in a scrambled (hashed) form, with counts that are deleted automatically within two days. The server does not store the text or the audio, and it never receives a name, an email address, payment details or anything about your child.</p>
+<p>If you add your own Amazon Web Services key instead, the text goes straight from your device to Amazon Polly in your own account, and nothing goes to the LoganSays server. In both cases Amazon processes the text under the <a href="https://aws.amazon.com/privacy/">AWS Privacy Notice</a>.</p>
+
+<h2>LoganSays Plus subscription (optional)</h2>
+<p>LoganSays Plus is an optional subscription bought through Apple's App Store. Apple handles the payment; we never see your name, Apple Account or payment details. The app checks your subscription with Apple on the device. Communication features (the talk board, keyboard, your own buttons and recordings, and the iPad voices) are always free.</p>
 
 <h2>YouTube videos</h2>
 <p>When you search for or add videos, LoganSays uses the YouTube Data API to look up results. Videos play in YouTube's own player. When videos are searched for or played, YouTube (Google) may receive information such as your IP address and the videos viewed. This is handled under the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. LoganSays uses YouTube's privacy-enhanced (no-cookie) mode where it can.</p>
@@ -46,7 +51,7 @@
 <p>LoganSays is designed to be set up by a parent or caregiver for their child. The app does not ask for a child's name, age, contact details or other personal information. It also does not collect any such information for the developer. There is no advertising and no tracking of any kind.</p>
 
 <h2>Data sharing and selling</h2>
-<p>We do not sell, rent or share personal information, and we do not collect any. The only outside services involved are those described above (Apple iCloud, Amazon Polly and YouTube). They are used only when you use those features.</p>
+<p>We do not sell, rent or share personal information, and we do not collect any. The only outside services involved are those described above (Apple iCloud and the App Store, Amazon Web Services for the child voices, and YouTube). They are used only when you use those features.</p>
 
 <h2>Changes to this policy</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
